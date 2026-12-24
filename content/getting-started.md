@@ -25,7 +25,7 @@ curl -fsSL https://raw.githubusercontent.com/raskell-io/vela/main/install.sh | b
 To pin a version or install somewhere else:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/raskell-io/vela/main/install.sh | bash -s -- --version v0.5.1 --to /opt/bin
+curl -fsSL https://raw.githubusercontent.com/raskell-io/vela/main/install.sh | bash -s -- --version v0.6.1 --to /opt/bin
 ```
 
 Create the server config. Start with Let's Encrypt's staging environment so a mistake does not run into rate limits, and switch `staging` to `false` once a deploy works.
